@@ -114,7 +114,7 @@ def main():
 
     try:
         transaction = json.loads(
-            args.transaction_json.read_text(encoding="utf-8"),
+            args.transaction_json.read_text(encoding="utf-8-sig"),
             object_pairs_hook=_unique_object,
         )
         report = inspect_transaction(transaction)
